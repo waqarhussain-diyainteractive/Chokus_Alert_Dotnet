@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>ChokusAlert</id>
+    <version>1.0.2</version>
+    <authors>Waqar Hussain Keeryo</authors>
+    <license type="file">LICENSE.txt</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <readme>README.md</readme>
+    <description>A lightweight, professional error alerting middleware for ASP.NET Core.</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net9.0" />
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net9.0">
+        <frameworkReference name="Microsoft.AspNetCore.App" />
+      </group>
+    </frameworkReferences>
+  </metadata>
+  <files>
+    <file src="C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\bin\Release\net9.0\ChokusAlert.dll" target="lib\net9.0\ChokusAlert.dll" />
+    <file src="C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\README.md" target="\README.md" />
+    <file src="C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\LICENSE.txt" target="\LICENSE.txt" />
+  </files>
+</package>

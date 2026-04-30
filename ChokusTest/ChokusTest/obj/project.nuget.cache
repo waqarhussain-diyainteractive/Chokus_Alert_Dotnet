@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "0f8nl3hc8HQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\CC\\Desktop\\ChokusTest\\ChokusTest\\ChokusTest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\CC\\.nuget\\packages\\chokusalert\\1.0.2\\chokusalert.1.0.2.nupkg.sha512",
+    "C:\\Users\\CC\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.13\\microsoft.aspnetcore.openapi.9.0.13.nupkg.sha512",
+    "C:\\Users\\CC\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\CC\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.15\\microsoft.windowsdesktop.app.ref.9.0.15.nupkg.sha512",
+    "C:\\Users\\CC\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.15\\microsoft.netcore.app.ref.9.0.15.nupkg.sha512",
+    "C:\\Users\\CC\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.15\\microsoft.aspnetcore.app.ref.9.0.15.nupkg.sha512",
+    "C:\\Users\\CC\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.15\\microsoft.netcore.app.host.win-x64.9.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

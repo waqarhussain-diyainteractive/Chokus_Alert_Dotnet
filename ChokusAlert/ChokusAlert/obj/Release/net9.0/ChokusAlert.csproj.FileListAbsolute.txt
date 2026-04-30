@@ -1,0 +1,11 @@
+C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\bin\Release\net9.0\ChokusAlert.deps.json
+C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\bin\Release\net9.0\ChokusAlert.dll
+C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\bin\Release\net9.0\ChokusAlert.pdb
+C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\obj\Release\net9.0\ChokusAlert.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\obj\Release\net9.0\ChokusAlert.AssemblyInfoInputs.cache
+C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\obj\Release\net9.0\ChokusAlert.AssemblyInfo.cs
+C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\obj\Release\net9.0\ChokusAlert.csproj.CoreCompileInputs.cache
+C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\obj\Release\net9.0\ChokusAlert.dll
+C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\obj\Release\net9.0\refint\ChokusAlert.dll
+C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\obj\Release\net9.0\ChokusAlert.pdb
+C:\Users\CC\Desktop\Chokus Alert\Dotnet\ChokusAlert\ChokusAlert\obj\Release\net9.0\ref\ChokusAlert.dll
